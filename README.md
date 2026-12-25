@@ -1,5 +1,14 @@
 # Working capital forecast
 
+## Visual analysis
+
+![Scenario analysis](scenario-chart.svg)
+
+Fictional sales and cost assumptions. A longer collection cycle ties up additional cash.
+
+[Calculation code](analysis.py)
+
+
 Estimate cash tied up in receivables and inventory, net of supplier credit, for a fictional business.
 
 ## Run
